@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Tìm hiểu 80 năm Lời kêu gọi Toàn quốc kháng chiến</title>
+<title>Tìm hiểu lịch sử 80 năm Ngày Toàn quốc kháng chiến</title>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600&family=Noto+Serif:wght@700&display=swap" rel="stylesheet">
 <style>
 :root{--do:#8f1218;--vang:#f2c14e;--giay:#f7f3ea;--muc:#2b211c;--vien:#ddd0bb}
@@ -27,7 +27,7 @@ td,th{border-bottom:1px solid var(--vien);padding:8px;text-align:left}tr.top{bac
 footer{text-align:center;padding:20px;font-size:14px}
 .diem{font-size:40px;font-weight:700;color:var(--do);margin:0}#gcn{width:100%;border:1px solid var(--vien)}
 </style><script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script></head><body>
-<header><b>★ 80 năm</b><h1>Cuộc thi tìm hiểu lịch sử 80 năm Lời kêu gọi Toàn quốc kháng chiến</h1><div>19/12/1946 – 19/12/2026</div></header>
+<header><b>★ 80 năm</b><h1>Cuộc thi tìm hiểu lịch sử 80 năm Ngày Toàn quốc kháng chiến</h1><div>19/12/1946 – 19/12/2026</div></header>
 <main id="app"></main>
 <footer><a href="#" id="adm">Dành cho Ban Tổ chức</a></footer>
 <script>
@@ -109,7 +109,7 @@ async function chungNhan(r,so){
  chu(r[0].toUpperCase(),440,54,'#17468f',1);g.fillStyle='#b8902f';g.fillRect(360,465,680,2);
  chu(`Đã trả lời đúng ${r[5]}/${SOCAU} câu trong ${Math.floor(r[6]/60)} phút ${r[6]%60} giây`,520,30);
  chu('Đơn vị: '+r[1],568,28);
- chu('CUỘC THI TÌM HIỂU LỊCH SỬ 80 NĂM',640,34,'#2b211c',1);chu('LỜI KÊU GỌI TOÀN QUỐC KHÁNG CHIẾN',688,34,'#2b211c',1);
+ chu('CUỘC THI TÌM HIỂU LỊCH SỬ 80 NĂM',640,34,'#2b211c',1);chu('NGÀY TOÀN QUỐC KHÁNG CHIẾN',688,34,'#2b211c',1);
  chu('(19/12/1946 – 19/12/2026)',732,28,'#8f1218');
  chu('Mã bài thi: '+so.toUpperCase(),815,24);chu('Ngày chứng nhận: '+new Date(r[7]).toLocaleDateString('vi-VN'),852,24);
  g.fillStyle='#b8902f';g.beginPath();g.arc(1170,805,75,0,7);g.fill();sao(1170,805,50,'#fff3cf');
